@@ -7,9 +7,12 @@ def main():
     emp2 = readEmployee()
     emp3 = Employee.Employee
     emp3 = readEmployee()
+    emp4 = readEmployee()
     PrintEmployee(emp1)
     PrintEmployee(emp2)
     PrintEmployee(emp3)
+    PrintEmployee(emp4)
+    
 
 #Function that reads an employee's details and returns an object of type Employee
 def readEmployee() -> Employee.Employee:
