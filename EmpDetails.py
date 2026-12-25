@@ -1,4 +1,5 @@
 import Employee
+import EmployeeNew as EmployeeNew
 
 #main function that does create the employee objects and prints the values
 def main():
@@ -12,11 +13,26 @@ def main():
     PrintEmployee(emp2)
     PrintEmployee(emp3)
     PrintEmployee(emp4)
+    emp5 = EmployeeNew.Employee()
+    emp5 = readEmployeeNew()
+    PrintEmployee(emp5)
     
-
 #Function that reads an employee's details and returns an object of type Employee
 def readEmployee() -> Employee.Employee:
     emp = Employee.Employee()
+    print('Please enter Employee Name')
+    emp.set_name(input())
+    print('Please enter Employee ID number')
+    emp.set_IDNumber(input())
+    print('Please enter Employee Department')
+    emp.set_Department(input())
+    print('Please enter Employee Job Title')
+    emp.set_JobTitle(input())
+    return emp
+
+#Function that reads an employee's details and returns an object of type EmployeeNew
+def readEmployeeNew() -> EmployeeNew.Employee:
+    emp = EmployeeNew.Employee()
     print('Please enter Employee Name')
     emp.set_name(input())
     print('Please enter Employee ID number')
